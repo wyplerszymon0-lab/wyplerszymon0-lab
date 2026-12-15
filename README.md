@@ -1,4 +1,4 @@
-# Hi, I'm Szymon Wypler 👋
+# Hi, I'm Szymon Wypler 
 
 **Junior developer** from Poland working where **data**, **AI** and **geospatial / GIS** meet: from geodetic survey data to machine-learning models and LLM evaluation.
 
